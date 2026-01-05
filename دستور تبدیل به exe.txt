@@ -1,0 +1,1 @@
+pyinstaller --noconfirm --onefile --windowed --icon="Icon.ico" --add-data "Icon.ico;." --add-data "IRANSans.ttf;."  Leave_managment-18-3.py
